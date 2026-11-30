@@ -158,21 +158,6 @@ Potential areas for future development include:
 - Further workflow automation.
 - Additional customisation options.
 
-## Repository Structure
-
-```text
-framixbooks/
-│
-├── README.md
-│
-└── screenshots/
-    ├── shop-overview.png
-    ├── authentication-dashboard.png
-    ├── customer-order-management.png
-    ├── invoicing-payments.png
-    └── app-showcase.png
-```
-
 ## Project Credits
 
 **FramixBooks**
